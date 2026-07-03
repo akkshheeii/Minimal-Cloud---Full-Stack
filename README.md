@@ -1,7 +1,7 @@
 
 <div align="center">
 
-### LocalCloud
+### Cloud Storage System
 Upload • Download • Organize • Analyze
 
 
